@@ -37,7 +37,7 @@
 
 ## 装上它
 
-先有 Via：**[via.viayoo.com](https://vi.viayoo.com/)** ｜ [Google Play](https://play.google.com/store/apps/details?id=mark.via.gp) ｜ [酷安](https://www.coolapk.com/apk/mark.via) ｜ [官网](https://viayoo.com/)
+先有 Via
 
 脚本本体由 Via 自带的脚本管理加载，不需要装 Tampermonkey：
 
